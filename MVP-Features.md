@@ -7,6 +7,7 @@
 | DELETE        |      *     |    *    |     *     |    *   |
 
 ---
+# Features
 
 ## User Authentication 
 
@@ -48,3 +49,14 @@
 * [ DELETE ] : Logged-in users can delete any favorites from their account.
 
 ---
+
+# Bonus Features
+
+## User Profile
+
+* Users will be able to have a profile page where they can view their favorites, comments, and images that they have uploaded to Discovr.
+* Users will have the ability un-favorite any images as well as manage their comments
+
+## AWS
+
+* Users will be able to upload images from their computers instead of linking an image.
