@@ -1,5 +1,5 @@
 
-| CRUD Features |  Images    | Comments|    Tags   |Favorites|
+| CRUD Features |  Images    | Comments|   Likes   |Favorites|
 | ------------- |:----------:|:-------:|:---------:|:------:|
 | CREATE        |      *     |    *    |     *     |    *   |
 | READ          |      *     |    *    |     *     |    *   |
@@ -42,11 +42,11 @@
 
 ---
 
-## Favorites
+## Likes
 
-* [ CREATE ] : Logged-in users can add a favorite to an image.
-* [ READ ] : Logged-in users can view all their favorites from the website.
-* [ DELETE ] : Logged-in users can delete any favorites from their account.
+* [ CREATE ] : Logged-in users can like an image.
+* [ READ ] : Logged-in users can view all their likes from the website.
+* [ DELETE ] : Logged-in users can delete any likes from their accounts.
 
 ---
 
