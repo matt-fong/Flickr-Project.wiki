@@ -52,10 +52,10 @@
 
 # Bonus Features
 
-## User Profile
+## User Profile (You Page)
 
-* Users will be able to have a profile page where they can view their favorites, comments, and images that they have uploaded to Discovr.
-* Users will have the ability un-favorite any images as well as manage their comments
+* Users will be able to have a profile page where they can view their Likes and Photos that they have uploaded to Discovr.
+* Users will have the ability un-like any photos.
 
 ## AWS
 
