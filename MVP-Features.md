@@ -1,10 +1,10 @@
 
-| CRUD Features |  Images    | Comments|   Likes   |  Tags  |
-| ------------- |:----------:|:-------:|:---------:|:------:|
-| CREATE        |      *     |    *    |     *     |    *   |
-| READ          |      *     |    *    |     *     |    *   |
-| UPDATE        |      *     |    *    |           |        |
-| DELETE        |      *     |    *    |     *     |    *   |
+| CRUD Features |  Images    | Comments|   Likes   |  Tags  |  Search |
+| ------------- |:----------:|:-------:|:---------:|:------:|:--------:
+| CREATE        |      *     |    *    |     *     |    *   |    *    |
+| READ          |      *     |    *    |     *     |    *   |    *    |
+| UPDATE        |      *     |    *    |           |        |         |
+| DELETE        |      *     |    *    |     *     |    *   |         |
 
 ---
 # Features
@@ -47,6 +47,13 @@
 * [ CREATE ] : Logged-in users can create tags for images belonging to their account.
 * [ READ ] : Users can view the tags of any listed images.
 * [ DELETE ] : Logged-in users can delete any tags belonging to an image created/posted from their account.
+
+---
+
+## Search
+
+* [ CREATE ] : Users can create searches for images with the associated image titles/tags
+* [ READ ] : Users can are able to view the search results
 
 ---
 
