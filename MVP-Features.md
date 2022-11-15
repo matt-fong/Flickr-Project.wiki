@@ -59,8 +59,7 @@
 
 # Bonus Features
 
-## User Profile (You Page)
-
+## User Profile
 * Users will be able to have a profile page where they can view their Likes and Photos that they have uploaded to Discovr.
 * Users will have the ability un-like any photos.
 
