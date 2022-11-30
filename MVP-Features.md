@@ -65,4 +65,4 @@
 
 ## AWS
 
-* Users will be able to upload images from their computers instead of linking an image.
+* Users will be able to upload photos from their computers.
